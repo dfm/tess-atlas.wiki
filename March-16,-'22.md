@@ -13,3 +13,5 @@
 - [lk fail to download data](https://github.com/dfm/tess-atlas/issues/157)
 - [mem errors during plotting from bulk analysis](https://github.com/dfm/tess-atlas/issues/192) 
     - was able to run on events, `idata` saved but not phase plots :( 
+- [some other errors from bulk analysis (documented from last runs)](https://github.com/dfm/tess-atlas/issues/166)
+- [Multi-modal posterior](https://github.com/dfm/tess-atlas/issues/184): what should we do? 
